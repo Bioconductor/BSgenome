@@ -30,7 +30,7 @@
     The \link{BSgenome} object to export.
   }
   \item{con}{
-    A \link[rtracklayer]{FastaFile} or \link[rtracklayer]{TwoBitFile} object.
+    A \link[rtracklayer]{FastaFile} or \link[Bioc.2bit]{TwoBitFile} object.
 
     Alternatively \code{con} can be a single string containing the
     path to a FASTA or twoBit file, in which case either the file extension
@@ -58,7 +58,7 @@
     \code{TRUE} by default.
   }
   \item{...}{
-    Extra arguments. The method for \link[rtracklayer]{TwoBitFile} objects
+    Extra arguments. The method for \link[Bioc.2bit]{TwoBitFile} objects
     forwards them to \code{\link{bsapply}}.
   }
 }
@@ -70,8 +70,11 @@
     \item The \code{\link[BiocIO]{export}} generic function in the
           \pkg{BiocIO} package.
 
-    \item \link[rtracklayer]{FastaFile} and \link[rtracklayer]{TwoBitFile}
-          objects in the \pkg{rtracklayer} package.
+    \item \link[rtracklayer]{FastaFile} objects in the \pkg{rtracklayer}
+          package.
+
+    \item \link[Bioc.2bit]{TwoBitFile} objects in the \pkg{Bioc.2bit}
+          package.
   }
 }
 
