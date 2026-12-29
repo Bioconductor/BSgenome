@@ -60,17 +60,17 @@ writeBSgenomeToTwobit <- function(x, filepath, ...)
     object <- bsapply(
         new("BSParams", X=x, FUN=function(chr) {
             i <<- i + 1
-            rtracklayer:::.DNAString_to_twoBit(chr, seqnames(x)[i])
+            Bioc.2bit:::.DNAString_to_twoBit(chr, seqnames(x)[i])
         }))
-    invisible(rtracklayer:::.TwoBits_export(object, filepath))
+    invisible(Bioc.2bit:::.TwoBits_export(object, filepath))
 }
 
 setMethod("export", c("BSgenome", "TwoBitFile"),
     function(object, con, format, ...)
     {
         if (!missing(format))
-            rtracklayer:::checkArgFormat(con, format)
-        writeBSgenomeToTwobit(object, rtracklayer:::twoBitPath(path(con)), ...)
+            Bioc.2bit:::checkTwoBitFormat(format)
+        writeBSgenomeToTwobit(object, path(con), ...)
     }
 )
 

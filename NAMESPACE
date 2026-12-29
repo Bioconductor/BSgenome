@@ -13,8 +13,9 @@ import(XVector)
 import(Biostrings)
 importFrom(BiocIO, export)
 importMethodsFrom(BiocIO, import, export)
-importClassesFrom(rtracklayer, TwoBitFile)
-importFrom(rtracklayer, TwoBitFile)
+importClassesFrom(rtracklayer, FastaFile)
+importClassesFrom(Bioc.2bit, TwoBitFile)
+importFrom(Bioc.2bit, TwoBitFile)
 import(Rsamtools)
 
 
@@ -86,7 +87,7 @@ exportMethods(
     consensusMatrix, consensusString,
     matchPWM, countPWM, vmatchPattern, vcountPattern,
 
-    ## Methods for generics defined in the rtracklayer package:
+    ## Methods for generics defined in the BiocIO package:
     export
 )
 
